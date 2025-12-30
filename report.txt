@@ -1,0 +1,76 @@
+
+================================================================================
+Размерность датасета (строки, столбцы)
+================================================================================
+(849, 11)
+
+================================================================================
+Информация о типах данных (df.info())
+================================================================================
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 849 entries, 0 to 848
+Data columns (total 11 columns):
+ #   Column                          Non-Null Count  Dtype  
+---  ------                          --------------  -----  
+ 0   Unnamed: 0                      849 non-null    int64  
+ 1   inter_api_access_duration(sec)  848 non-null    float64
+ 2   api_access_uniqueness           848 non-null    float64
+ 3   sequence_length(count)          849 non-null    float64
+ 4   vsession_duration(min)          849 non-null    int64  
+ 5   ip_type                         849 non-null    object 
+ 6   num_sessions                    849 non-null    float64
+ 7   num_users                       849 non-null    float64
+ 8   num_unique_apis                 849 non-null    float64
+ 9   source                          849 non-null    object 
+ 10  classification                  849 non-null    object 
+dtypes: float64(6), int64(2), object(3)
+memory usage: 73.1+ KB
+
+================================================================================
+Количество пропусков по столбцам
+================================================================================
+Unnamed: 0                        0
+inter_api_access_duration(sec)    1
+api_access_uniqueness             1
+sequence_length(count)            0
+vsession_duration(min)            0
+ip_type                           0
+num_sessions                      0
+num_users                         0
+num_unique_apis                   0
+source                            0
+classification                    0
+
+================================================================================
+Счётные (числовые) столбцы: статистика (среднее/медиана/откл.)
+================================================================================
+Колонка>	среднее;	медиана;	отклонение
+inter_api_access_duration(sec)>	2.02;	0.00;	30.12
+api_access_uniqueness>	0.17;	0.02;	0.27
+sequence_length(count)>	60.62;	16.81;	199.37
+vsession_duration(min)>	6110.04;	195.00;	48834.13
+num_sessions>	564.81;	167.00;	1134.26
+num_users>	393.78;	141.00;	901.93
+num_unique_apis>	64.20;	35.00;	76.11
+
+================================================================================
+Категориальные столбцы: уникальные значения и частоты
+================================================================================
+
+ip_type
+ip_type
+default       770
+datacenter     79
+Name: count, dtype: int64
+
+source
+source
+E    745
+F    104
+Name: count, dtype: int64
+
+classification
+classification
+normal     551
+outlier    298
+Name: count, dtype: int64
